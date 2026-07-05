@@ -1,0 +1,6 @@
+<?php
+verifierDisponibilite();
+
+calculerMontant();
+
+creerCommande();

@@ -1,0 +1,6 @@
+<?php
+envoyerPaiement();
+
+confirmerPaiement();
+
+genererRecu();

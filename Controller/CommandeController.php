@@ -1,0 +1,7 @@
+<?php
+
+ajouterAuPanier();
+
+passerCommande();
+
+confirmation();
